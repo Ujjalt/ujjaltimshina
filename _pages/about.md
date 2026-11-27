@@ -17,6 +17,11 @@ redirect_from:
   </div>
 
 
+<p style="font-size: 12px; line-height: 1.5; color: #d8ecd2;">
+  सत्यमेव जयते नानृतम्।
+</p>
+
+
 <div align="center" style="margin: 20px 0 10px 0;">
   <a href="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/7bc346bda454be79f45be47e1b9a7fca427e2207/images/MY%20life.png" target="_blank">
     <img
