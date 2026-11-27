@@ -17,8 +17,25 @@ redirect_from:
   </div>
 
 
-<p style="font-size: 17px; line-height: 1.5; color: #d8ecd2; text-align: center; margin: 0 auto;">
-  सत्यमेव जयते नानृतम्।
+<div style="
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(216, 236, 210, 0.25);
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin: 12px auto;
+  max-width: 320px;
+">
+  <p style="
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #d8ecd2;
+    margin: 0;
+    letter-spacing: 0.4px;
+  ">
+    सत्यमेव जयते नानृतम्।
 </p>
 
 <div align="center" style="margin: 20px 0 10px 0;">
