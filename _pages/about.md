@@ -16,28 +16,6 @@ redirect_from:
    <p style="font-size: 16px; color: #d8ecd2; margin-top: -10px;">Gangtok, Sikkim, India</p>
   </div>
 
-
-<div style="
-  text-align: center;
-  background: rgba(255, 255, 255, 0.12);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(216, 236, 210, 0.25);
-  border-radius: 8px;
-  padding: 12px 20px;
-  margin: 12px auto;
-  max-width: 320px;
-">
-  <p style="
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #d8ecd2;
-    margin: 0;
-    letter-spacing: 0.4px;
-  ">
-    सत्यमेव जयते नानृतम्।
-</p>
-
 <div align="center" style="margin: 20px 0 10px 0;">
   <a href="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/7bc346bda454be79f45be47e1b9a7fca427e2207/images/MY%20life.png" target="_blank">
     <img
