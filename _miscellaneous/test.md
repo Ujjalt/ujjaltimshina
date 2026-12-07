@@ -165,6 +165,78 @@ I have a few rather peculiar little joys, too. I love the sound of a pen gliding
 
 <div style="background:#0e2e0e; padding:18px 22px; border-radius:8px; color:#e8f5e8; font-family:Georgia, serif; font-size:16px; line-height:1.8;">
 
+<h3 style="font-family:'Georgia',serif; color:#e8f5e8; margin-top:0;">Operator Analysis — A Renaissance: My First Research Talk</h3>
+
+<p align="center" style="margin:4px 0 10px;">
+  <strong style="font-family:'Georgia',serif; color:#e8f5e8;">2nd–4th December 2026 | IMSc, Chennai</strong>
+</p>
+
+<!-- Personal Note -->
+<div style="background:#0e2e0e; padding:12px 16px; border-radius:8px; margin-bottom:10px; color:#e8f5e8; font-family:Georgia,serif;">
+
+<p style="margin:0; line-height:1.65; color:#e8f5e8; font-family:Georgia,serif;">
+
+Some experiences stay with you long after they are over, not necessarily because of what happened, but because of what they made you think and feel. My visit to the conference <em>Operator Analysis — A Renaissance</em>, held at the Institute of Mathematical Sciences (IMSc), Chennai, from 2nd to 4th December 2026, was one such experience.
+
+This was my first research talk at a conference. I was presenting my first work with my advisor, titled <strong>"A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc."</strong> The work generalises the Korányi–Misra construction in the study of homogeneous operators in the Cowen–Douglas class over the unit disc to the setting of the unit polydisc.
+
+Honestly, I was quite nervous. I was going to speak in front of a room full of experts in the area, and, more importantly, in front of the very renowned mathematician Prof. Gadadhar Misra. The thought itself was quite intimidating.
+
+I had a lot of material to cover in just 30 minutes, and I think that showed in the way I delivered the talk. I was speaking super fast! There was simply too much I wanted to explain, and not enough time. Looking back, I know there is a lot I could have done better.
+
+ What really struck me was the way of living life with mathematics. There was something about everyone's approach to mathematics and life that made me think about myself in ways I had not quite expected.
+
+I found myself reflecting on my own journey, my approach towards research, the way I spend my time, and what I really want to do with my life. Meeting Prof. Misra gave me a lot of ground for introspection. It reminded me how much I still have to learn, how much I need to improve, and how far I am from where I would like to be.
+
+And strangely, that feeling was not discouraging at all. It was motivating. Sometimes, meeting someone makes you realise that there is a whole world of possibilities ahead of you, and that you have barely scratched the surface.
+
+I returned from Chennai with a lot of thoughts running through my mind. Perhaps that is what made this conference so memorable for me. Beyond the mathematics, the discussions, and my first research talk, it gave me a reason to pause and reflect on the person I am.
+
+A few days at a conference, but so much to think about!
+
+</p>
+</div>
+
+<!-- Swipeable Conference Photographs -->
+<div style="width:100%; max-width:750px; margin:0 auto 18px;">
+
+  <div style="width:100%; overflow-x:auto; scroll-snap-type:x mandatory; display:flex; scrollbar-width:thin; -webkit-overflow-scrolling:touch;">
+  <!-- Image 1 -->
+    <div style="min-width:100%; height:320px; scroll-snap-align:center; display:flex; justify-content:center; align-items:center;">
+      <div style="width:85%; height:320px; display:flex; justify-content:center; align-items:center;">
+        <img src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/e9c0a5db91f0117341c78c997720bc447f12e6ea/images/IMSC-1.jpg" alt="IMSc conference photograph 1" style="width:100%; height:100%; object-fit:contain; border-radius:8px;">
+      </div>
+    </div>
+    <!-- Image 2 -->
+    <div style="min-width:100%; height:320px; scroll-snap-align:center; display:flex; justify-content:center; align-items:center;">
+      <div style="width:85%; height:320px; display:flex; justify-content:center; align-items:center;">
+        <img src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/e9c0a5db91f0117341c78c997720bc447f12e6ea/images/IMSC-2.jpg" alt="IMSc conference photograph 2" style="width:100%; height:100%; object-fit:contain; border-radius:8px;">
+      </div>
+    </div>
+    <!-- Image 3 -->
+    <div style="min-width:100%; height:320px; scroll-snap-align:center; display:flex; justify-content:center; align-items:center;">
+      <div style="width:85%; height:320px; display:flex; justify-content:center; align-items:center;">
+        <img src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/e9c0a5db91f0117341c78c997720bc447f12e6ea/images/IMSC-3.jpg" alt="IMSc conference photograph 3" style="width:100%; height:100%; object-fit:contain; border-radius:8px;">
+      </div>
+    </div>
+    <!-- Image 4 -->
+    <div style="min-width:100%; height:320px; scroll-snap-align:center; display:flex; justify-content:center; align-items:center;">
+      <div style="width:85%; height:320px; display:flex; justify-content:center; align-items:center;">
+        <img src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/e9c0a5db91f0117341c78c997720bc447f12e6ea/images/IMSC-4.jpg" alt="IMSc conference photograph 4" style="width:100%; height:100%; object-fit:contain; border-radius:8px;">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+
+
+<hr style="border-color:#2e5e2e; margin:25px 0;">
+
+<div style="background:#0e2e0e; padding:18px 22px; border-radius:8px; color:#e8f5e8; font-family:Georgia, serif; font-size:16px; line-height:1.8;">
+
 <h3 style="font-family:'Georgia',serif; color:#e8f5e8; margin-top:0;">An Uncertain Trip to Mussoorie — When Lansdowne Took a Different Turn</h3>
 
 <p align="center" style="margin:4px 0 10px;">
