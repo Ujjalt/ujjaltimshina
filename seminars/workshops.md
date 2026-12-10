@@ -9,7 +9,6 @@ author_profile: true
   Below is a complete list of workshops, conferences, seminars, and lecture series I have attended over the years.
 </div>
 
-
 <!-- ===== Meetings ===== -->
 
 <div style="background:#0e2e0e; padding:12px 18px; border-radius:8px; margin-bottom:10px; margin-top:24px;">
@@ -18,9 +17,21 @@ author_profile: true
   </h3>
 </div>
 
-- **Operator Analysis — A Renaissance**, held on December 2–4, 2026, at the Institute of Mathematical Sciences (IMSc), Chennai. Attended the meeting and presented my first research talk titled *A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc*.
+<div style="font-family: Georgia, serif; font-size: 16px; line-height: 1.6;">
 
-- **Joint Research Symposium in Mathematics, Geometry and Related Areas**, held on December 3–5, 2026, at IIIT Delhi. Attended the meeting and presented a research talk titled *Homogeneous Operator Tuples in the Cowen–Douglas Class* on December 5, 2026.
+<div style="background:#0e2e0e; padding:15px 20px; border-radius:8px; margin-bottom:12px; color: #e8f5e8;">
+  <strong style="color: #e8f5e8;">Operator Analysis — A Renaissance</strong><br>
+  <span style="color: #a8d5a8; font-size: 14px;">The Institute of Mathematical Sciences (IMSc), Chennai &middot; December 2–4, 2026</span><br>
+  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and presented my first research talk at a conference, titled <em>A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc</em>.</span>
+</div>
+
+<div style="background:#0e2e0e; padding:15px 20px; border-radius:8px; margin-bottom:12px; color: #e8f5e8;">
+  <strong style="color: #e8f5e8;">Joint Research Symposium in Mathematics, Geometry and Related Areas</strong><br>
+  <span style="color: #a8d5a8; font-size: 14px;">IIIT Delhi &middot; December 3–5, 2026</span><br>
+  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and presented a research talk titled <em>Homogeneous Operator Tuples in the Cowen–Douglas Class</em> on December 5, 2026.</span>
+</div>
+
+</div>
 
 <!-- ===== Conferences ===== -->
 
