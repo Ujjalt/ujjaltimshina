@@ -9,6 +9,19 @@ author_profile: true
   Below is a complete list of workshops, conferences, seminars, and lecture series I have attended over the years.
 </div>
 
+
+<!-- ===== Meetings ===== -->
+
+<div style="background:#0e2e0e; padding:12px 18px; border-radius:8px; margin-bottom:10px; margin-top:24px;">
+  <h3 style="margin: 0; font-family: Georgia, serif; font-size: 18px; color: #e8f5e8; letter-spacing: 0.03em;">
+    Meetings
+  </h3>
+</div>
+
+- **Operator Analysis — A Renaissance**, held on December 2–4, 2026, at the Institute of Mathematical Sciences (IMSc), Chennai. Attended the meeting and presented my first research talk at a conference, titled *A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc*.
+
+- **Joint Research Symposium in Mathematics, Geometry and Related Areas**, held on December 3–5, 2026, at IIIT Delhi. Attended the meeting and presented a research talk titled *Homogeneous Operator Tuples in the Cowen–Douglas Class* on December 5, 2026.
+
 <!-- ===== Conferences ===== -->
 
 <div style="background:#0e2e0e; padding:12px 18px; border-radius:8px; margin-bottom:10px; margin-top:24px;">
