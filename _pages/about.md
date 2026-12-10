@@ -256,14 +256,7 @@ I have completed doctoral-level coursework in Reproducing Kernel Hilbert Spaces 
     />
   </div>
 
-  <div align="center" style="margin: 20px 0;">
-    <img 
-      src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/239aaec9f51e03e9b8253bdb175965861c10c604/images/Final.png"
-      alt="Final Image"
-      width="340"
-      style="border-radius: 6px;"
-    />
-  </div>
+
 
 <div style="max-width:800px; margin:20px auto; border:1px solid #2f4f2f; border-radius:8px; padding:22px; background-color:#f6faf6; text-align:center;">
 
