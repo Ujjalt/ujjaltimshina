@@ -13,6 +13,10 @@ Below is a complete list of workshops, seminars, and lecture series I have atten
 
 ## Workshops and Seminars
 
+- **Operator Analysis — A Renaissance**, held on December 2–4, 2026, at the Institute of Mathematical Sciences (IMSc), Chennai. Attended the meeting and presented my first research talk at a conference, titled *A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc*.
+
+- **Joint Research Symposium in Mathematics, Geometry and Related Areas**, held on December 3–5, 2026, at IIIT Delhi. Attended the meeting and presented a research talk titled *Homogeneous Operator Tuples in the Cowen–Douglas Class* on December 5, 2026.
+
 - **ICMAM Latin America Satellite Conference on Differential Geometry 2025**, held on September 25–26, 2025, jointly organized by Universidade Estadual de Maringá and Universidad de las Américas.
 
 - **Math IntroSeries, Course-1 on Generalized Weyl Algebras and Their Representations**, organized by the Institute of Mathematics, University of the Philippines Diliman; North-Eastern Hill University; Mindanao State University – Iligan Institute of Technology; Central Mindanao University; and Linnaeus University, held from June 30 to July 10, 2025.
