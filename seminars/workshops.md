@@ -22,13 +22,13 @@ author_profile: true
 <div style="background:#0e2e0e; padding:15px 20px; border-radius:8px; margin-bottom:12px; color: #e8f5e8;">
   <strong style="color: #e8f5e8;">Operator Analysis — A Renaissance</strong><br>
   <span style="color: #a8d5a8; font-size: 14px;">The Institute of Mathematical Sciences (IMSc), Chennai &middot; December 2–4, 2026</span><br>
-  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and presented my first research talk at a conference, titled <em>A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc</em>.</span>
+  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and presented my first research talk titled <em>A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc</em>.</span>
 </div>
 
 <div style="background:#0e2e0e; padding:15px 20px; border-radius:8px; margin-bottom:12px; color: #e8f5e8;">
   <strong style="color: #e8f5e8;">Joint Research Symposium in Mathematics, Geometry and Related Areas</strong><br>
   <span style="color: #a8d5a8; font-size: 14px;">IIIT Delhi &middot; December 3–5, 2026</span><br>
-  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and presented a research talk titled <em>Homogeneous Operator Tuples in the Cowen–Douglas Class</em> on December 5, 2026.</span>
+  <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and delivered a talk titled <em>Homogeneous Operator Tuples in the Cowen–Douglas Class</em> on December 5, 2026.</span>
 </div>
 
 </div>
