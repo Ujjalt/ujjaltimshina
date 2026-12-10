@@ -18,7 +18,7 @@ author_profile: true
   </h3>
 </div>
 
-- **Operator Analysis — A Renaissance**, held on December 2–4, 2026, at the Institute of Mathematical Sciences (IMSc), Chennai. Attended the meeting and presented my first research talk at a conference, titled *A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc*.
+- **Operator Analysis — A Renaissance**, held on December 2–4, 2026, at the Institute of Mathematical Sciences (IMSc), Chennai. Attended the meeting and presented my first research talk titled *A Family of Homogeneous Operator Tuples in the Cowen–Douglas Class over the Unit Polydisc*.
 
 - **Joint Research Symposium in Mathematics, Geometry and Related Areas**, held on December 3–5, 2026, at IIIT Delhi. Attended the meeting and presented a research talk titled *Homogeneous Operator Tuples in the Cowen–Douglas Class* on December 5, 2026.
 
