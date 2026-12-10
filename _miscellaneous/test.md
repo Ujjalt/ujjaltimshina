@@ -158,6 +158,53 @@ I have a few rather peculiar little joys, too. I love the sound of a pen gliding
 </div>
 
 
+<hr style="border-color:#2e5e2e; margin:25px 0;">
+
+<div style="background:#0e2e0e; padding:18px 22px; border-radius:8px; color:#e8f5e8; font-family:Georgia, serif; font-size:16px; line-height:1.8;">
+
+<h3 style="font-family:'Georgia',serif; color:#e8f5e8; margin-top:0;">Joint Research Symposium in Mathematics, Geometry and Related Areas: A Research Talk at IIIT Delhi</h3>
+
+<p align="center" style="margin:4px 0 10px;">
+<strong style="font-family:'Georgia',serif; color:#e8f5e8;">3rd–5th December 2026 | IIIT Delhi</strong>
+</p>
+
+<!-- Personal Note -->
+<div style="background:#0e2e0e; padding:12px 16px; border-radius:8px; margin-bottom:10px; color:#e8f5e8; font-family:Georgia,serif;">
+
+<p style="margin:0; line-height:1.65; color:#e8f5e8; font-family:Georgia,serif;">
+
+Immediately after attending <em>Operator Analysis — A Renaissance</em> at IMSc, Chennai, I had another research talk at IIIT Delhi as part of the <em>Joint Research Symposium in Mathematics, Geometry and Related Areas</em>, held from 3rd to 5th December 2026.
+
+I gave a talk on <strong><a href="https://ujjalt.github.io/ujjaltimshina/talks/2026-12-05-talk-11/" style="color:#b9d6b4;">"Homogeneous Operator Tuples in the Cowen–Douglas Class."</a></strong>
+
+This was quite a rush! I arrived at the IIIT Delhi campus from IMSc Chennai at around 2 AM on the morning of 5th December, and my talk was scheduled for 10:50 AM that very morning.
+
+Initially, I thought I would not be able to wake up in time because I was extremely tired. But fortunately, I managed to wake up and give the talk.
+
+Interestingly, the same talk that I had completed in around 35 minutes at IMSc took approximately 1 hour and 6 minutes at IIIT Delhi. This time, my speaking speed had slowed down considerably, and I was able to explain things much more slowly and comfortably.
+
+I felt happy about this because I could finally take my time and explain the mathematics I had been working on for the last two years. Unlike my talk at IMSc, I did not feel the same pressure to rush through the material. I could explain the work at my own pace.
+
+It was a tiring few days, travelling from Chennai to Delhi and then immediately preparing for another talk. But I am glad that I managed to do it!
+
+</p>
+</div>
+
+<!-- Symposium Photograph -->
+<div style="width:100%; max-width:750px; margin:0 auto 18px;">
+
+  <div style="width:100%; overflow-x:auto; scroll-snap-type:x mandatory; display:flex; scrollbar-width:thin; -webkit-overflow-scrolling:touch;">
+
+  <div style="min-width:100%; height:320px; scroll-snap-align:center; display:flex; justify-content:center; align-items:center;">
+      <div style="width:85%; height:320px; display:flex; justify-content:center; align-items:center;">
+        <img src="https://raw.githubusercontent.com/Ujjalt/ujjaltimshina/f0c6e62152b92b53a6ac958ad11194706a2bdb2e/images/Geometry-Discussion.jpg" alt="Geometry Discussion at IIIT Delhi" style="width:100%; height:100%; object-fit:contain; border-radius:8px;">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
 
 
 
