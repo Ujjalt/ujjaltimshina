@@ -27,7 +27,7 @@ author_profile: true
 
 <div style="background:#0e2e0e; padding:15px 20px; border-radius:8px; margin-bottom:12px; color: #e8f5e8;">
   <strong style="color: #e8f5e8;">Joint Research Symposium in Mathematics, Geometry and Related Areas</strong><br>
-  <span style="color: #a8d5a8; font-size: 14px;">IIIT Delhi &middot; December 3–5, 2026</span><br>
+  <span style="color: #a8d5a8; font-size: 14px;">IIIT Delhi, IIT Delhi & Shiv Nadar University &middot; December 3–5, 2026</span><br>
   <span style="color: #e8f5e8; font-size: 15px;">Attended the meeting and delivered a talk titled <em>Homogeneous Operator Tuples in the Cowen–Douglas Class</em> on December 5, 2026.</span>
 </div>
 
