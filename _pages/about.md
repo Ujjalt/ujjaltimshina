@@ -182,7 +182,8 @@ The study of homogeneous operators is central to understanding geometric models 
 
 <p style="font-family: Georgia, serif; color: #1a3d1a; font-style: italic;">
 My current research focuses on describing these operators using the actions of Lie groups and identifying invariants that determine their equivalence classes under unitary transformations.
-</p>
+</p> 
+I am studying an advanced course in Functional Analysis this semester, which focuses on the spectral properties of bounded linear operators on Banach spaces, compact operators on Banach spaces, and the spectral theory of self-adjoint and normal operators on Hilbert spaces. The course also introduces the concept of invariant subspaces, leading to the study of Lomonosov's Theorem and Scott Brown's Theorem. Finally, it covers the fundamentals of Banach algebras and C*-algebras, culminating in the Commutative Gelfand–Naimark Theorem.
 
   <hr style="border:0; border-top:1px solid #b7d7b7; margin:18px 0;">
 
